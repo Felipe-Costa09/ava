@@ -1,0 +1,27 @@
+*{
+   font-family: sans-serif;
+   background-color: rgb(204, 206, 209);
+ 
+}
+
+h1{
+   font-family: 'Times New Roman', Times, serif;
+   color: rgb(0, 0, 0);
+   text-align: center; 
+   margin: 20px;
+}
+h2{
+
+    font-family: serif;
+    font-size: 80;
+    font-weight: 200;
+    text-align: center;
+    
+}
+h3{
+
+    font-family:'Times New Roman', Times, serif;
+    font-size: 50;
+    font-weight: 999;
+   text-align: left;
+}
